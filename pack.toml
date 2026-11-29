@@ -1,12 +1,12 @@
 name = "Christmas Craft"
 author = "Alex & friends"
-version = "0.5.42"
+version = "0.5.43"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "35ae6b1733909d3460d8754f8a9136056dd6e05b32a909b6a7a8a930dbb3c3fd"
+hash = "c00de881342e0b819a062dc4ba5f67facfa096f55862419e39d8434dfd2966cc"
 
 [versions]
 minecraft = "1.21.1"
