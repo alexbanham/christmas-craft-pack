@@ -42,7 +42,7 @@ hash = "a9f22cc7e36e8316685fca19cf92715c5c0a5a05d16fa766add5790b85265dd7"
 
 [[files]]
 file = "config/amc.json"
-hash = "32eed3aa12247b654815f9b3e2015eabf358e38856a453b75008fad80842bfb4"
+hash = "b8102b139718220535c4d07de95ce69a66f30a1691e01d8d3cc3fd4cd1c65909"
 
 [[files]]
 file = "config/bits_n_bobs-common.toml"
@@ -110,11 +110,11 @@ hash = "f65973e66eadb5a0328d1580c8dbbc29f3c61bd3ab451d727cd1e362b7d11516"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/casino.snbt"
-hash = "20c5b7df44f33ebf4bb16d312cdadc2a6ec155775a21fba72bc70a28a316ad08"
+hash = "830c601091becdd5eebecece9b6aa2032155ff1b699b68845340e2b582bb15a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/casino_build.snbt"
-hash = "73d5787d00878ac39447dd5c9541b45b1f26c08f48f92491391da1891cb5419f"
+hash = "c701be0ed9a4272c2ff0dbf94984f711c6d9214bd0fc8ed540fcc3ff5cae3cee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/casino_workshop.snbt"
@@ -186,7 +186,7 @@ hash = "1968b1172f4184e36962ea8442accf213b5f8b69b998a18c8d4b045026441741"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "014f4d51167ab374ab00e768c9e888d27085ce322fe8b816fc14a09dc9a5d9e2"
+hash = "6a96e6df4aa79365a13621d6f53a685ab00b074f03bc0d638ce027dec3607729"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/advent.snbt"
@@ -1831,7 +1831,7 @@ hash = "8892e94cbb6cd3fec2c69a0e15354f18fdf4d124119cc4e3e838ed15fe5c3695"
 
 [[files]]
 file = "mods/0-cccasino.pw.toml"
-hash = "5ce7e13895aa6c1f9cb001012790b3be195574a0c889e7ac219dbdf5d9f18843"
+hash = "d46007e43e425e7ac25be80d52745355edac686baf895c0cef6a4f0fbf45aec0"
 metafile = true
 
 [[files]]

@@ -540,6 +540,14 @@
 		""
 		"{image:item:cccasino:slot_cabinet width:16 height:16 align:center click_action:show_recipe:cccasino:slot_cabinet}"
 	]
+	"task.19F8D84A9EB739CC.title": "Land a bauble on a winning plate at a Bauble Drop"
+	"quest.19C4BA5DF678C848.title": "Bauble Drop"
+	"quest.19C4BA5DF678C848.quest_subtitle": "A star, a tree of pegs, a bin."
+	"quest.19C4BA5DF678C848.quest_desc": [
+		"Hold chips and use a Bauble Drop: each chip drops from the star as a bauble, bounces down the pegs and pays what the plate under its bin says. The caps on its console pick your row of plates: . The last cap gives back the baubles still waiting. Land a bauble on a plate that pays more than it cost."
+		""
+		"{image:item:cccasino:bauble_drop width:16 height:16 align:center click_action:show_recipe:cccasino:bauble_drop}"
+	]
 	"quest.4FD3128EC2BDE93E.title": "Behind the Silver"
 	"quest.4FD3128EC2BDE93E.quest_subtitle": "One card a day, all through Advent."
 	"quest.4FD3128EC2BDE93E.quest_desc": [
@@ -780,7 +788,7 @@
 		"A Crafts & Additions Rolling Mill rolls brass ingots into rods; the Lathe turns them and sandpaper finishes them. You will need plenty."
 		"Workshop: Lathe (brass rod) = 2 Rough Brass Fittings."
 		"Sandpaper, by hand or on a Deployer: Rough Brass Fitting = Brass Fitting."
-		"Goes into: Dealing Shoe, Split-Flap Screen, Padded Rail, Racing Reindeer and 3 more."
+		"Goes into: Dealing Shoe, Split-Flap Screen, Padded Rail, Peg Board and 4 more."
 	]
 	"quest.33F5C32A51EC7A8D.title": "Printing Inks"
 	"quest.33F5C32A51EC7A8D.quest_subtitle": "Red, black and gold."
@@ -826,14 +834,14 @@
 	"quest.046BF9F97A37F92E.quest_desc": [
 		"Every table keeps its float in a chip tray, and every cabinet stands on one. It is made on a sequenced-assembly belt, not in the Workshop."
 		"Sequenced assembly on a brass sheet: Deployer (Brass Fitting), Deployer (Velvet), Spout (50 mB Card Varnish), Press = Chip Tray."
-		"Goes into: Cabinet Plinth, Dealer's Station."
+		"Goes into: Cabinet Plinth, Dealer's Station, Drop Console."
 	]
 	"quest.08990150A624EEF9.title": "The Table Base"
 	"quest.08990150A624EEF9.quest_subtitle": "The geared foot under a game."
 	"quest.08990150A624EEF9.quest_desc": [
 		"The geared pedestal that stations, plinths, the Start Gate and the Starter's Box stand on."
 		"Mechanical Crafters, 3 wide by 3 tall: 4 stripped spruce logs + 2 shafts + 2 cogwheels + andesite casing = Table Base."
-		"Goes into: Cabinet Plinth, Dealer's Station, Start Gate, Starter's Box."
+		"Goes into: Cabinet Plinth, Dealer's Station, Drop Console, Start Gate, Starter's Box."
 	]
 	"quest.3DC2E07FEA1E56D5.title": "The Dealer Console"
 	"quest.3DC2E07FEA1E56D5.quest_subtitle": "Nixie read-out and value boxes."
@@ -1080,7 +1088,7 @@
 	"quest.0B9F65B7550A5250.quest_desc": [
 		"Back-lit glass printed in red and gold: the topper of every Jingle Reels and Video Poker cabinet."
 		"Workshop: Press (Black-Core Board + Gold Ink + Red Ink + glass pane) = Cabinet Art."
-		"Goes into: Split-Flap Screen, Gingerbread Village Slot Machine, Nutcracker March Slot Machine, Reel Drum Housing and 3 more."
+		"Goes into: Drop Console, Split-Flap Screen, Gingerbread Village Slot Machine, Nutcracker March Slot Machine and 4 more."
 	]
 	"quest.2E56FCF595062EBA.title": "Slot Reels"
 	"quest.2E56FCF595062EBA.quest_subtitle": "Spun and printed."
@@ -1148,6 +1156,56 @@
 	"quest.3CFEC80388472529.quest_desc": [
 		"A slot machine with its own screen: Nutcracker soldiers march across the reels. A turning shaft goes into the back of the lower block."
 		"Workshop: Press (2 Reel Banks + Cabinet Art + note block), then Lathe (2 brass sheets + 2 redstone lamps) = Nutcracker March Slot Machine."
+	]
+	"quest.76163996099A79E2.title": "Peg Boards"
+	"quest.76163996099A79E2.quest_subtitle": "A bulb on every peg."
+	"quest.76163996099A79E2.quest_desc": [
+		"Spruce boughs on a night-sky panel, set with brass pegs that each carry a bulb: the tree a chip bounces down."
+		"Workshop: Lathe (2 Brass Fittings), then Press (2 spruce planks + redstone lamp) = 4 Peg Boards."
+		"Goes into: Bauble Drop."
+	]
+	"quest.3C7CC3BB05E503B7.title": "Chip Lifts"
+	"quest.3C7CC3BB05E503B7.quest_subtitle": "Brass cups on a rail."
+	"quest.3C7CC3BB05E503B7.quest_desc": [
+		"The board's side posts. Brass cups ride a rail up each one and carry chips back to the hopper."
+		"Workshop: Lathe (andesite casing + cogwheel), then Press (brass sheet) = 4 Chip Lifts."
+		"Goes into: Bauble Drop."
+	]
+	"quest.719E040EC98501A4.title": "Payout Rails"
+	"quest.719E040EC98501A4.quest_subtitle": "Bins over the plates."
+	"quest.719E040EC98501A4.quest_desc": [
+		"Brass bins over a strip of payout plates: where a chip lands and what it pays."
+		"Workshop: Press (2 brass sheets + spruce planks) = 2 Payout Rails."
+		"Goes into: Bauble Drop."
+	]
+	"quest.4B14596B4271E55C.title": "The Drop Console"
+	"quest.4B14596B4271E55C.quest_subtitle": "Caps and a mat."
+	"quest.4B14596B4271E55C.quest_desc": [
+		"The board's middle foot: the caps that pick your row of plates, the mat your winnings land on, and the board's shaft at the back."
+		"Workshop: Press (Chip Tray + Cabinet Art), then Lathe (Table Base + shaft) = Drop Console."
+		"Goes into: Bauble Drop."
+	]
+	"quest.64C72A2A8D9D4255.title": "The Star Hopper"
+	"quest.64C72A2A8D9D4255.quest_subtitle": "It crowns the tree."
+	"quest.64C72A2A8D9D4255.quest_desc": [
+		"The gold star and the hopper under it that every chip drops from. It goes in the middle of the top row."
+		"Workshop: Press (2 golden sheets + chute), then Lathe (redstone lamp) = Star Hopper."
+		"Goes into: Bauble Drop."
+	]
+	"task.32349B0DCDB22094.title": "Form a Bauble Drop"
+	"quest.037F8B102CFA4C0C.title": "Bauble Drop"
+	"quest.037F8B102CFA4C0C.quest_subtitle": "A tree of brass pegs."
+	"quest.037F8B102CFA4C0C.quest_desc": [
+		"An upright tree of pegs, built row by row."
+		"On the floor: 2 Payout Rails, Drop Console (first, facing you), 2 Payout Rails; rows 2 to 4: Chip Lift, 3 Peg Boards, Chip Lift; top row: Chip Lift, Peg Board, Star Hopper, Peg Board, Chip Lift."
+		"It forms as the last piece goes in."
+		"Power: a shaft into the back of the Drop Console (the side away from the player)."
+		""
+		"{image:cccasino:textures/gui/quest/mb_bauble_drop.png width:200 height:78 align:center}"
+		""
+		"{image:cccasino:textures/gui/quest/mb_plan_bauble_drop.png width:200 height:78 align:center}"
+		""
+		"{image:item:cccasino:bauble_drop width:16 height:16 align:center click_action:show_recipe:cccasino:bauble_drop}"
 	]
 	"quest.02CF580964732304.title": "The Flap Card Bank"
 	"quest.02CF580964732304.quest_subtitle": "Varnished leaves on one axle."
@@ -1309,8 +1367,8 @@
 	"quest.7AFD9F19F49554E6.title": "Tinsel Rates"
 	"quest.7AFD9F19F49554E6.quest_subtitle": "Game by game."
 	"quest.7AFD9F19F49554E6.quest_desc": [
-		"How fast Tinsel comes depends on the game, not on whether you win. Riskier games earn more:"
-		"Tinsel for every 100 chips bet, with no luck: Video Poker 0.21, Blackjack 0.45, Baccarat 0.80 to 14.25, Ultimate Texas Hold'em 0.90, Snowball Roulette 2.65, Jingle Reels 3.28, Reindeer Derby 9.76 to 10.30, Wheel of Gifts 11.06 to 24.02, Advent Scratcher 19.92."
+		"Tinsel comes by the game you play, win or lose. Riskier games earn more:"
+		"Tinsel for every 100 chips bet, with no luck: Video Poker 0.21, Blackjack 0.45, Baccarat 0.80 to 14.25, Ultimate Texas Hold'em 0.90, Snowball Roulette 2.65, Jingle Reels 3.28, Reindeer Derby 9.76 to 10.30, Wheel of Gifts 11.06 to 24.02, Bauble Drop 2.62, Advent Scratcher 19.92."
 	]
 	"task.12B704EEE3B01EFE.title": "Got it"
 	"quest.1F17B86C229F752E.title": "Saving Up"

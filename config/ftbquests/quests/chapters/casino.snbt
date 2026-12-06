@@ -204,6 +204,55 @@
 			]
 		}
 		{
+			"id": "19C4BA5DF678C848"
+			"dependencies": [
+				"17B3295222734544"
+			]
+			"icon": {
+				"id": "cccasino:bauble_drop"
+			}
+			"x": 2.5d
+			"y": -1.25d
+			"shape": "circle"
+			"size": 1.0d
+			"tasks": [
+				{
+					"id": "19F8D84A9EB739CC"
+					"type": "advancement"
+					"advancement": "cccasino:tablegames/bauble_drop_won"
+					"criterion": ""
+					"icon": {
+						"id": "cccasino:bauble_drop"
+					}
+				}
+			]
+			"rewards": [
+				{
+					"id": "36B10F503F70D97F"
+					"type": "xp"
+					"xp": 50
+				}
+				{
+					"id": "3416361C0A9B35E2"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "469A6893D8715228"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "60797E9CCB1FB259"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_25"
+						"count": 1
+					}
+				}
+			]
+		}
+		{
 			"id": "4FD3128EC2BDE93E"
 			"dependencies": [
 				"17B3295222734544"

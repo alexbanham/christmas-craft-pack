@@ -1900,6 +1900,324 @@
 			]
 		}
 		{
+			"id": "76163996099A79E2"
+			"dependencies": [
+				"0F03E2ABFFB16E4D"
+			]
+			"icon": {
+				"id": "cccasino:peg_board"
+			}
+			"x": 5.0d
+			"y": 13.5d
+			"shape": "circle"
+			"size": 1.0d
+			"tasks": [
+				{
+					"id": "78C60BE3FC3C5CF7"
+					"type": "item"
+					"item": {
+						"id": "cccasino:peg_board"
+						"count": 1
+					}
+					"count": 1
+				}
+			]
+			"rewards": [
+				{
+					"id": "33C34AE6FC20923F"
+					"type": "xp"
+					"xp": 50
+				}
+				{
+					"id": "6EDCF53E259CB7DD"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "62545B13CDE8C361"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "0C8E4A3764783324"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_25"
+						"count": 1
+					}
+				}
+			]
+		}
+		{
+			"id": "3C7CC3BB05E503B7"
+			"dependencies": [
+				"299AAAEF4829DB19"
+			]
+			"icon": {
+				"id": "cccasino:chip_lift"
+			}
+			"x": 5.0d
+			"y": 15.0d
+			"shape": "circle"
+			"size": 1.0d
+			"tasks": [
+				{
+					"id": "3994730071884210"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_lift"
+						"count": 1
+					}
+					"count": 1
+				}
+			]
+			"rewards": [
+				{
+					"id": "5B9DC0C93C0D44BE"
+					"type": "xp"
+					"xp": 50
+				}
+				{
+					"id": "2E5618688C6D585A"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "6A084806B836033B"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "1F3A1E051610F434"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_25"
+						"count": 1
+					}
+				}
+			]
+		}
+		{
+			"id": "719E040EC98501A4"
+			"dependencies": [
+				"299AAAEF4829DB19"
+			]
+			"icon": {
+				"id": "cccasino:payout_rail"
+			}
+			"x": 5.0d
+			"y": 16.5d
+			"shape": "circle"
+			"size": 1.0d
+			"tasks": [
+				{
+					"id": "26AB5C4AB053917E"
+					"type": "item"
+					"item": {
+						"id": "cccasino:payout_rail"
+						"count": 1
+					}
+					"count": 1
+				}
+			]
+			"rewards": [
+				{
+					"id": "2CB8160E11D8137F"
+					"type": "xp"
+					"xp": 50
+				}
+				{
+					"id": "65BBB83E9F5C768F"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "41D8DDD6AF4E51F1"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "14248641EF804066"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_25"
+						"count": 1
+					}
+				}
+			]
+		}
+		{
+			"id": "4B14596B4271E55C"
+			"dependencies": [
+				"0B9F65B7550A5250"
+				"046BF9F97A37F92E"
+				"08990150A624EEF9"
+			]
+			"icon": {
+				"id": "cccasino:drop_console"
+			}
+			"x": 7.5d
+			"y": 13.5d
+			"shape": "circle"
+			"size": 1.0d
+			"tasks": [
+				{
+					"id": "67CB206DC17ABA38"
+					"type": "item"
+					"item": {
+						"id": "cccasino:drop_console"
+						"count": 1
+					}
+					"count": 1
+				}
+			]
+			"rewards": [
+				{
+					"id": "06EB8167B40FBBF6"
+					"type": "xp"
+					"xp": 50
+				}
+				{
+					"id": "0B804DD3FFA49584"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "682EE83E87E79FD6"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "5DC1B3C1B6F55E72"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_25"
+						"count": 1
+					}
+				}
+			]
+		}
+		{
+			"id": "64C72A2A8D9D4255"
+			"dependencies": [
+				"299AAAEF4829DB19"
+			]
+			"icon": {
+				"id": "cccasino:star_hopper"
+			}
+			"x": 5.0d
+			"y": 18.0d
+			"shape": "circle"
+			"size": 1.0d
+			"tasks": [
+				{
+					"id": "25BD90A57A549EBA"
+					"type": "item"
+					"item": {
+						"id": "cccasino:star_hopper"
+						"count": 1
+					}
+					"count": 1
+				}
+			]
+			"rewards": [
+				{
+					"id": "0452025F02B49E6E"
+					"type": "xp"
+					"xp": 50
+				}
+				{
+					"id": "2DC2A63B9C1F1CC1"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "6BE20A61E1DE1E0D"
+					"type": "random"
+					"table_id": 3429631832040481656L
+				}
+				{
+					"id": "6B1DACEE1DFAC402"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_25"
+						"count": 1
+					}
+				}
+			]
+		}
+		{
+			"id": "037F8B102CFA4C0C"
+			"dependencies": [
+				"4B14596B4271E55C"
+				"719E040EC98501A4"
+				"3C7CC3BB05E503B7"
+				"76163996099A79E2"
+				"64C72A2A8D9D4255"
+			]
+			"icon": {
+				"id": "cccasino:bauble_drop"
+			}
+			"x": 7.5d
+			"y": 16.5d
+			"shape": "circle"
+			"size": 1.0d
+			"tasks": [
+				{
+					"id": "32349B0DCDB22094"
+					"type": "advancement"
+					"advancement": "cccasino:multiblock/bauble_drop"
+					"criterion": ""
+					"icon": {
+						"id": "cccasino:bauble_drop"
+					}
+				}
+			]
+			"rewards": [
+				{
+					"id": "5E5FB5C42960D62C"
+					"type": "xp"
+					"xp": 350
+				}
+				{
+					"id": "503E1812BEA09C65"
+					"type": "random"
+					"table_id": 4055748288478083086L
+				}
+				{
+					"id": "5AA490982D039854"
+					"type": "random"
+					"table_id": 4055748288478083086L
+				}
+				{
+					"id": "3CFE461C7691D5B6"
+					"type": "random"
+					"table_id": 4055748288478083086L
+				}
+				{
+					"id": "44BE520B90C8656B"
+					"type": "random"
+					"table_id": 4055748288478083086L
+				}
+				{
+					"id": "434E565CC2279940"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_250"
+						"count": 1
+					}
+				}
+				{
+					"id": "5414E4E68824E851"
+					"type": "item"
+					"item": {
+						"id": "cccasino:chip_50"
+						"count": 1
+					}
+				}
+			]
+		}
+		{
 			"id": "02CF580964732304"
 			"dependencies": [
 				"70221A959234FE1A"
