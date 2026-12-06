@@ -191,7 +191,7 @@ hash = "1968b1172f4184e36962ea8442accf213b5f8b69b998a18c8d4b045026441741"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6a96e6df4aa79365a13621d6f53a685ab00b074f03bc0d638ce027dec3607729"
+hash = "23144f31932855f7d2707dc9035c4f433d6ca147c6f63ad98241e21cd16cb7e0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/advent.snbt"
@@ -1840,7 +1840,7 @@ hash = "8892e94cbb6cd3fec2c69a0e15354f18fdf4d124119cc4e3e838ed15fe5c3695"
 
 [[files]]
 file = "mods/0-cccasino.pw.toml"
-hash = "d46007e43e425e7ac25be80d52745355edac686baf895c0cef6a4f0fbf45aec0"
+hash = "903ecca1306e1a0821d54b7b9f60d1b117734ea62dc9f7e9890ba09fc6add6ea"
 metafile = true
 
 [[files]]
