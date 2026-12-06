@@ -5,6 +5,11 @@ file = "CREDITS.md"
 hash = "53cd4eb2ccbbee2e37b97577a8a3fb756d1e2866236453f3f97965e44f4b886f"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "5c2aaf143b361f698c5f8c5875473494a8a5afb31d8779dfec8db03c504b8a5b"
+preserve = true
+
+[[files]]
 file = "config/MiniMOTD/icons/christmascraft.png"
 hash = "6235a37d03c33941fe712376d8a4a696eda6ecc565cb8b9f93e99f5bbc8eb8f6"
 
@@ -1738,6 +1743,10 @@ file = "kubejs/client_scripts/create-addons.js"
 hash = "7ea46071a58878750eecb4e8fe4a4259964454123ffe31a60be20b87749cb4b5"
 
 [[files]]
+file = "kubejs/client_scripts/distant-horizons-shaders.js"
+hash = "f1a34e2bc6d74fe3f2ecb9cc5316d37eee838f55aef33b24f201ae3c29746405"
+
+[[files]]
 file = "kubejs/client_scripts/food-drink.js"
 hash = "f05c77f10848694eb7e7d95a352fce28efd93b23f26e1a94a2a8fd7bf6f40f93"
 
@@ -2402,6 +2411,11 @@ metafile = true
 [[files]]
 file = "mods/display-delight.pw.toml"
 hash = "063634f47239896738fe3c27d33e3449f6f69cdef4400e2852240b2acf5fdfab"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
 metafile = true
 
 [[files]]
