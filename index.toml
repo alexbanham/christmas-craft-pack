@@ -1744,7 +1744,7 @@ hash = "7ea46071a58878750eecb4e8fe4a4259964454123ffe31a60be20b87749cb4b5"
 
 [[files]]
 file = "kubejs/client_scripts/distant-horizons-shaders.js"
-hash = "574c4da96223d62aa4d1fd121f08a15ebfbb77907dbf2d2e7b9780694912cb1f"
+hash = "f1a34e2bc6d74fe3f2ecb9cc5316d37eee838f55aef33b24f201ae3c29746405"
 
 [[files]]
 file = "kubejs/client_scripts/food-drink.js"

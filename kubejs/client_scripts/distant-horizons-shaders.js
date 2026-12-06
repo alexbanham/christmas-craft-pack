@@ -1,15 +1,16 @@
 // Christmas Craft 2026 - Distant Horizons with shaders (client).
-// With shaders on, the Iris shader pipeline that exists while a world is still opening does not line up with Distant
-// Horizons: far terrain is drawn through nearby blocks and water has no surface. Reloading the shader pipeline once
-// the loading screen has gone cures it, and so does reloading after the window or the GUI scale changes (seen
-// 2026-12-06 with DH 3.4.0, Iris 1.8.14-beta.1 and Complementary Reimagined r5.9.3; a reload made while the loading
-// screen was still up did not hold).
-// So: once DH has its depth texture and no loading screen is up, reload the shader pipeline three seconds later, and
-// again one second after the window size or GUI scale changes. Nothing happens with shaders off.
+// With shaders on, the picture is wrong after a world opens: far terrain is drawn through nearby blocks and water has
+// no surface. Reloading the shader pipeline cures it, but only once the loading screen has gone: a reload made while
+// it was still up did not hold, and one made three seconds after it went did (seen 2026-12-06 with DH 3.4.0, Iris
+// 1.8.14-beta.1 and Complementary Reimagined r5.9.3; why the early one fails is not known). A window or GUI-scale
+// change needs a reload too.
+// So: three seconds after a loading screen goes or the dimension changes, and one second after the window size or
+// GUI scale changes, reload the shader pipeline. Nothing happens with shaders off.
 
 var dhShaderTex = -1
 var dhShaderSize = ''
 var dhShaderDueIn = -1
+var dhShaderDim = ''
 var DH_SHADER_OPEN_TICKS = 60
 var DH_SHADER_RESIZE_TICKS = 20
 
@@ -33,10 +34,16 @@ ClientEvents.tick(event => {
     dhShaderTex = -1
     dhShaderSize = ''
     dhShaderDueIn = -1
+    dhShaderDim = ''
     return
   }
   try {
-    if (dhShaderLoadingScreenUp()) return
+    var dim = String(Client.level.dimension)
+    if (dhShaderLoadingScreenUp() || dim != dhShaderDim) {   // arm again: reload once this has settled
+      dhShaderDim = dim
+      dhShaderTex = -1
+      return
+    }
     var tex = dhShaderDepthTexture()
     if (tex <= 0) return
     var size = Client.window.width + 'x' + Client.window.height + '@' + Client.window.guiScale
