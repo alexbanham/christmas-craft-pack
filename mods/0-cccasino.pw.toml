@@ -1,8 +1,8 @@
 name = "Christmas Craft Casino"
-filename = "cccasino-0.0.34.jar"
+filename = "cccasino-0.0.35.jar"
 side = "both"
 
 [download]
-url = "https://github.com/alexbanham/christmas-craft-pack/releases/download/cccasino-0.0.34-20261206/cccasino-0.0.34.jar"
+url = "https://github.com/alexbanham/christmas-craft-pack/releases/download/cccasino-0.0.35-20261207/cccasino-0.0.35.jar"
 hash-format = "sha256"
-hash = "682a3240a5d54a2c101985f824a6ba268cb3bf3e82e49e3b32a849bbbc345651"
+hash = "be314f6029a00efe4f85ea844314fe6c3ff4c44467d7939726a41b82118399a7"
