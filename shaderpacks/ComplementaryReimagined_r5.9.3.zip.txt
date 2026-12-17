@@ -1,0 +1,1 @@
+shadowDistance=128.0
